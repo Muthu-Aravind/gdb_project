@@ -1,8 +1,8 @@
 # Predicting GDP from Economic Indicators
 
 **Project:** Udacity Data Science Blog Post Project  
-**Author:** (Your Name) — replace with your name before submission  
-**Date:** YYYY-MM-DD
+**Author:** Muthu Aravind R  
+**Date:** 2025-11-13
 
 ## Motivation
 This project demonstrates the CRISP-DM data science workflow by predicting a country's GDP (current US$) using common macroeconomic indicators. The aim is to identify the most important features, evaluate a model, and present a short scenario-driven prediction.
